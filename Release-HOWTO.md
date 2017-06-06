@@ -75,7 +75,7 @@ Before we commit the tag and set ourselves up for the next development drive, we
 
     % mv tmp/javadoc/X.Y .​
     % rm -r tmp/​
-    % git add -A 
+    % git add X.Y/
     % git commit -a -m "X.Y Release Javadoc"
     % git push
 
