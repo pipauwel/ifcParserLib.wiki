@@ -57,6 +57,7 @@ In all of the steps below, replace X.Y with the actual release number.
 
 # Prepare the Release Artifacts (Dry-Run)
 
+    % vim pom.xml (change project version from X.Y to X.Y-SNAPSHOT)
     % rm -rf ~/.m2/repository/com/github/pipauwel/IfcParserLib
     % mvn release:clean release:prepare -DdryRun=true 
 
