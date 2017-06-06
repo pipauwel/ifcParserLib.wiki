@@ -58,6 +58,8 @@ In all of the steps below, replace X.Y with the actual release number.
 # Prepare the Release Artifacts (Dry-Run)
 
     % vim pom.xml (change project version from X.Y to X.Y-SNAPSHOT)
+    % git commit -a -m "temp update to snapshot version X.Y-SNAPSHOT"
+    % git push
     % rm -rf ~/.m2/repository/com/github/pipauwel/IfcParserLib
     % mvn release:clean release:prepare -DdryRun=true 
 
