@@ -37,12 +37,18 @@ In all of the steps below, replace X.Y with the actual release number.
 
     % git checkout master
     % vim pom.xml (change project version from X.Y-SNAPSHOT to X.Y)
+    % git commit -a -m "update to release version X.Y"
+    % git push
     % mvn javadoc:javadoc
-    % mkdir -p /tmp/javadoc/X.Y/
-    % cp -r target/site/apidocs/ /tmp/javadoc/X.Y/
+    % mkdir -p tmp/javadoc/X.Y/
+    % cp -r target/site/apidocs/ tmp/javadoc/X.Y/
+
     % git checkout gh-pages
     % git pull
-    % mv /tmp/javadoc/X.Y .
+    % vim pom.xml (change project version from X.Y-SNAPSHOT to X.Y)
+    % mv tmp/javadoc/X.Y .
+    % rm -r tmp/
+    % git add -A
     % git commit -a -m "X.Y Release Javadoc"
     % git push
     % git checkout master
