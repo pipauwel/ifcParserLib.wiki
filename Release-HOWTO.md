@@ -46,9 +46,8 @@ In all of the steps below, replace X.Y with the actual release number.
     % git checkout gh-pages
     % git pull
     % vim pom.xml (change project version from X.Y-SNAPSHOT to X.Y)
-    % mv tmp/javadoc/X.Y .
-    % rm -r tmp/
-    % git add -A
+    % cp -r tmp/javadoc/X.Y .
+    % git add X.Y/
     % git commit -a -m "X.Y Release Javadoc"
     % git push
     % git checkout master
